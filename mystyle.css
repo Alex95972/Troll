@@ -1,0 +1,35 @@
+html {
+  height: 100%;
+}
+
+.MainPage {
+  height: 100%;
+  margin: 0;
+}
+
+.support {
+  min-height: 100vh;
+}
+.palmier {
+  height: 100vh;
+  width: 25vh;
+  background-image: url("c:/Users/AlexandreHELENON/Downloads/44299738-paume-feuille-coin-vectoriel.webp");
+  background-repeat: no-repeat;
+  background-position: left top;
+  background-attachment: fixed;
+}
+
+.border {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: static;
+  max-width: 50%;
+  height: 50%;
+}
+
+.link {
+  color: red;
+  border: 2px dashed red;
+  padding: 2px 2px;
+}

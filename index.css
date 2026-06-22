@@ -1,0 +1,16 @@
+h1 {
+  color: red;
+  text-align: center;
+}
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+}
+.cheh {
+  min-height: 100vh;
+  background-image: url("c:/Users/AlexandreHELENON/Downloads/OIP (3).webp");
+  background-repeat: no-repeat;
+}
